@@ -1,0 +1,21 @@
+{
+  "name": "@local/dsh-group-guard",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "DSH plugin: block write/execute tool calls on group channels (prefix-based, before execution)",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "meta": {
+    "title": "零 · 群聊护栏",
+    "description": "在 group 信道（默认 qq-grp- 前缀）里，任何工具调用直接拒绝，并给她一句可照读的理由。"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
